@@ -1,0 +1,24 @@
+{
+  "name": "email-sender",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app-sendgrid.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@mailchimp/mailchimp_transactional": "^1.1.2",
+    "@sendgrid/mail": "^8.1.6",
+    "dotenv": "^17.2.3",
+    "nodemailer": "^7.0.12",
+    "p-limit": "^7.2.0",
+    "winston": "^3.19.0",
+    "winston-daily-rotate-file": "^5.0.0",
+    "xlsx": "^0.18.5"
+  }
+}

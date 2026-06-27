@@ -1,0 +1,5 @@
+[2026-04-11 11:49:56] error: ✗ [1/4] huyn0002+1@gmail.com: getaddrinfo ENOTFOUND smtp.ionos.com
+[2026-04-11 11:49:57] error: ✗ [2/4] thuanhuynhhp4@gmail.com: getaddrinfo ENOTFOUND smtp.ionos.com
+[2026-04-11 11:49:58] error: ✗ [3/4] nnplinh.214@gmail.com: getaddrinfo ENOTFOUND smtp.ionos.com
+[2026-04-11 11:49:59] error: ✗ [4/4] dinhtoan220806@gmail.com: getaddrinfo ENOTFOUND smtp.ionos.com
+[2026-04-11 11:50:00] error: ✗ [1/1] solpendra@gmail.com: getaddrinfo ENOTFOUND smtp.ionos.com

@@ -1,0 +1,172 @@
+[2026-04-11 11:08:40] info: --- SMTP sender ---
+[2026-04-11 11:08:40] info: Template: new-credits
+[2026-04-11 11:08:40] info: Language: en
+[2026-04-11 11:08:40] info: Resolved template: new-credits-en
+[2026-04-11 11:08:40] info: Recipients: 1
+[2026-04-11 11:08:40] info: Delay: 1000ms
+[2026-04-11 11:08:40] info: Dry run: no
+[2026-04-11 11:08:40] info: -------------------
+[2026-04-11 11:08:43] info: ✓ [1/1] thephuongop12@gmail.com
+[2026-04-11 11:09:18] info: --- SMTP sender ---
+[2026-04-11 11:09:18] info: Template: new-credits
+[2026-04-11 11:09:18] info: Language: en
+[2026-04-11 11:09:18] info: Resolved template: new-credits-en
+[2026-04-11 11:09:18] info: Recipients: 1
+[2026-04-11 11:09:18] info: Delay: 1000ms
+[2026-04-11 11:09:18] info: Dry run: no
+[2026-04-11 11:09:18] info: -------------------
+[2026-04-11 11:09:21] info: ✓ [1/1] havana03022003@gmail.com
+[2026-04-11 11:09:31] info: --- SMTP sender ---
+[2026-04-11 11:09:31] info: Template: new-credits
+[2026-04-11 11:09:31] info: Language: vi
+[2026-04-11 11:09:31] info: Resolved template: new-credits-vi
+[2026-04-11 11:09:31] info: Recipients: 1
+[2026-04-11 11:09:31] info: Delay: 1000ms
+[2026-04-11 11:09:31] info: Dry run: no
+[2026-04-11 11:09:31] info: -------------------
+[2026-04-11 11:09:33] info: ✓ [1/1] havana03022003@gmail.com
+[2026-04-11 11:33:33] info: --- SMTP sender ---
+[2026-04-11 11:33:33] info: Template: new-credits
+[2026-04-11 11:33:33] info: Language: vi
+[2026-04-11 11:33:33] info: Resolved template: new-credits-vi
+[2026-04-11 11:33:33] info: Recipients: 1
+[2026-04-11 11:33:33] info: Delay: 1000ms
+[2026-04-11 11:33:33] info: Dry run: no
+[2026-04-11 11:33:33] info: -------------------
+[2026-04-11 11:33:43] info: ✓ [1/1] havana03022003@gmail.com
+[2026-04-11 11:33:47] info: --- SMTP sender ---
+[2026-04-11 11:33:47] info: Template: new-credits
+[2026-04-11 11:33:47] info: Language: en
+[2026-04-11 11:33:47] info: Resolved template: new-credits-en
+[2026-04-11 11:33:47] info: Recipients: 1
+[2026-04-11 11:33:47] info: Delay: 1000ms
+[2026-04-11 11:33:47] info: Dry run: no
+[2026-04-11 11:33:47] info: -------------------
+[2026-04-11 11:33:51] info: ✓ [1/1] havana03022003@gmail.com
+[2026-04-11 11:35:04] info: --- SMTP sender ---
+[2026-04-11 11:35:04] info: Template: new-credits
+[2026-04-11 11:35:04] info: Language: en
+[2026-04-11 11:35:04] info: Resolved template: new-credits-en
+[2026-04-11 11:35:04] info: Recipients: 1
+[2026-04-11 11:35:04] info: Delay: 1000ms
+[2026-04-11 11:35:04] info: Dry run: no
+[2026-04-11 11:35:04] info: -------------------
+[2026-04-11 11:35:07] info: ✓ [1/1] thephuongop12@gmail.com
+[2026-04-11 11:38:04] info: --- SMTP sender ---
+[2026-04-11 11:38:04] info: Template: new-credits
+[2026-04-11 11:38:04] info: Language: en
+[2026-04-11 11:38:04] info: Resolved template: new-credits-en
+[2026-04-11 11:38:04] info: Recipients: 1
+[2026-04-11 11:38:04] info: Delay: 1000ms
+[2026-04-11 11:38:04] info: Dry run: no
+[2026-04-11 11:38:04] info: -------------------
+[2026-04-11 11:38:07] info: ✓ [1/1] havana03022003@gmail.com
+[2026-04-11 11:40:16] info: --- SMTP sender ---
+[2026-04-11 11:40:16] info: Template: new-credits
+[2026-04-11 11:40:16] info: Language: en
+[2026-04-11 11:40:16] info: Resolved template: new-credits-en
+[2026-04-11 11:40:16] info: Recipients: 1
+[2026-04-11 11:40:16] info: Delay: 1000ms
+[2026-04-11 11:40:16] info: Dry run: no
+[2026-04-11 11:40:16] info: -------------------
+[2026-04-11 11:40:19] info: ✓ [1/1] havana03022003@gmail.com
+[2026-04-11 11:40:22] info: --- SMTP sender ---
+[2026-04-11 11:40:22] info: Template: new-credits
+[2026-04-11 11:40:22] info: Language: vi
+[2026-04-11 11:40:22] info: Resolved template: new-credits-vi
+[2026-04-11 11:40:22] info: Recipients: 1
+[2026-04-11 11:40:22] info: Delay: 1000ms
+[2026-04-11 11:40:22] info: Dry run: no
+[2026-04-11 11:40:22] info: -------------------
+[2026-04-11 11:40:26] info: ✓ [1/1] havana03022003@gmail.com
+[2026-04-11 11:46:03] info: --- SMTP sender ---
+[2026-04-11 11:46:03] info: Template: new-credits
+[2026-04-11 11:46:03] info: Language: en
+[2026-04-11 11:46:03] info: Resolved template: new-credits-en
+[2026-04-11 11:46:03] info: Recipients: 1
+[2026-04-11 11:46:03] info: Delay: 1000ms
+[2026-04-11 11:46:03] info: Dry run: no
+[2026-04-11 11:46:03] info: -------------------
+[2026-04-11 11:46:06] info: ✓ [1/1] havana03022003@gmail.com
+[2026-04-11 11:46:18] info: --- SMTP sender ---
+[2026-04-11 11:46:18] info: Template: new-credits
+[2026-04-11 11:46:18] info: Language: vi
+[2026-04-11 11:46:18] info: Resolved template: new-credits-vi
+[2026-04-11 11:46:18] info: Recipients: 1
+[2026-04-11 11:46:18] info: Delay: 1000ms
+[2026-04-11 11:46:18] info: Dry run: no
+[2026-04-11 11:46:18] info: -------------------
+[2026-04-11 11:46:22] info: ✓ [1/1] havana03022003@gmail.com
+[2026-04-11 11:49:56] info: --- SMTP sender ---
+[2026-04-11 11:49:56] info: Template: new-credits
+[2026-04-11 11:49:56] info: Language: en
+[2026-04-11 11:49:56] info: Resolved template: new-credits-en
+[2026-04-11 11:49:56] info: Recipients: 4
+[2026-04-11 11:49:56] info: Delay: 1000ms
+[2026-04-11 11:49:56] info: Dry run: no
+[2026-04-11 11:49:56] info: -------------------
+[2026-04-11 11:50:00] info: --- SMTP sender ---
+[2026-04-11 11:50:00] info: Template: new-credits
+[2026-04-11 11:50:00] info: Language: vi
+[2026-04-11 11:50:00] info: Resolved template: new-credits-vi
+[2026-04-11 11:50:00] info: Recipients: 1
+[2026-04-11 11:50:00] info: Delay: 1000ms
+[2026-04-11 11:50:00] info: Dry run: no
+[2026-04-11 11:50:00] info: -------------------
+[2026-04-11 11:51:29] info: --- SMTP sender ---
+[2026-04-11 11:51:29] info: Template: new-credits
+[2026-04-11 11:51:29] info: Language: en
+[2026-04-11 11:51:29] info: Resolved template: new-credits-en
+[2026-04-11 11:51:29] info: Recipients: 5
+[2026-04-11 11:51:29] info: Delay: 1000ms
+[2026-04-11 11:51:29] info: Dry run: no
+[2026-04-11 11:51:29] info: -------------------
+[2026-04-11 11:51:32] info: ✓ [1/5] huyn0002+1@gmail.com
+[2026-04-11 11:52:51] info: --- SMTP sender ---
+[2026-04-11 11:52:51] info: Template: new-credits
+[2026-04-11 11:52:51] info: Language: en
+[2026-04-11 11:52:51] info: Resolved template: new-credits-en
+[2026-04-11 11:52:51] info: Recipients: 3
+[2026-04-11 11:52:51] info: Delay: 1000ms
+[2026-04-11 11:52:51] info: Dry run: no
+[2026-04-11 11:52:51] info: -------------------
+[2026-04-11 11:52:54] info: ✓ [1/3] thuanhuynhhp4@gmail.com
+[2026-04-11 11:52:58] info: ✓ [2/3] nnplinh.214@gmail.com
+[2026-04-11 11:53:02] info: ✓ [3/3] dinhtoan220806@gmail.com
+[2026-04-11 11:53:18] info: --- SMTP sender ---
+[2026-04-11 11:53:18] info: Template: new-credits
+[2026-04-11 11:53:18] info: Language: vi
+[2026-04-11 11:53:18] info: Resolved template: new-credits-vi
+[2026-04-11 11:53:18] info: Recipients: 1
+[2026-04-11 11:53:18] info: Delay: 1000ms
+[2026-04-11 11:53:18] info: Dry run: no
+[2026-04-11 11:53:18] info: -------------------
+[2026-04-11 11:53:21] info: ✓ [1/1] solpendra@gmail.com
+[2026-04-11 11:53:45] info: --- SMTP sender ---
+[2026-04-11 11:53:45] info: Template: new-credits
+[2026-04-11 11:53:45] info: Language: en
+[2026-04-11 11:53:45] info: Resolved template: new-credits-en
+[2026-04-11 11:53:45] info: Recipients: 1
+[2026-04-11 11:53:45] info: Delay: 1000ms
+[2026-04-11 11:53:45] info: Dry run: no
+[2026-04-11 11:53:45] info: -------------------
+[2026-04-11 11:53:47] info: ✓ [1/1] solpendra@gmail.com
+[2026-04-11 11:55:49] info: --- SMTP sender ---
+[2026-04-11 11:55:49] info: Template: new-credits
+[2026-04-11 11:55:49] info: Language: vi
+[2026-04-11 11:55:49] info: Resolved template: new-credits-vi
+[2026-04-11 11:55:49] info: Recipients: 2
+[2026-04-11 11:55:49] info: Delay: 1000ms
+[2026-04-11 11:55:49] info: Dry run: no
+[2026-04-11 11:55:49] info: -------------------
+[2026-04-11 11:55:52] info: ✓ [1/2] nnplinh.214@gmail.com
+[2026-04-11 11:55:56] info: ✓ [2/2] dinhtoan220806@gmail.com
+[2026-04-11 11:57:37] info: --- SMTP sender ---
+[2026-04-11 11:57:37] info: Template: new-credits
+[2026-04-11 11:57:37] info: Language: vi
+[2026-04-11 11:57:37] info: Resolved template: new-credits-vi
+[2026-04-11 11:57:37] info: Recipients: 1
+[2026-04-11 11:57:37] info: Delay: 1000ms
+[2026-04-11 11:57:37] info: Dry run: no
+[2026-04-11 11:57:37] info: -------------------
+[2026-04-11 11:57:40] info: ✓ [1/1] thuanhuynhhp4@gmail.com
